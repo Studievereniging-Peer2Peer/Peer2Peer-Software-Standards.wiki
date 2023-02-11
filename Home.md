@@ -2,6 +2,15 @@
 
 Hallo Peer2Peer softwarepersoon! Welkom in de hele interessante Wiki van Peer2Peer voor de ontwikkeling van software. Dit is het punt waaruit alle softwarestandaarden binnen de Peer2Peer software commissie geregeld zijn. 
 
+### Repositories
+Het gebruik van GitHub repositories wordt binnen de Software Commissie altijd gedaan. Er zijn hier ook een aantal regels aan verbonden. Namelijk,
+ 1. Er moet een code review plaatsvinden voordat iets naar de hoofdbranche gestuurd mag worden. Als het een project is met sensitieve kenmerken, dan moeten hier specifieke personen voor aangewezen worden die een verantwoordingsplicht zullen dragen.
+ 2.  Er moeten kwaliteitsmaatregelen getroffen worden als het gaat om software. (Denk CI/CD)
+ 3. De hoofdbranche is altijd protected, er mogen geen directe commits naar gedaan worden.
+ 4. Per feature wordt er gewerkt in een aparte branch.
+ 5. Complexere features dienen gedocumenteerd te worden in de wiki van de betreffende repository. Hier kan om gevraagd worden door andere ontwikkelaars.
+ 6. Er wordt gewerkt via project boards, dit is op een per-project basis. (Zie het `Projects` tabje.). Hieruit worden issues gemaakt, en deze issues worden opgelost.
+
 ### CI/CD
 Het automatiseren van het kwaliteitsproces is van belang. Processen zoals automatische testen, code style conformiteit en dergelijke opschoningen dienen geautomatiseerd te worden. Dit wordt gedaan via GitHub Actions.
 
