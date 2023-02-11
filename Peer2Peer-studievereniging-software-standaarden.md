@@ -43,4 +43,4 @@ Prefereer TypeScript over JavaScript ten alle tijden. Er wordt gebruik gemaakt v
 Refereer naar de Google Style Guide voor verdere code style guides, [deze kunnen hier gevonden worden](https://google.github.io/styleguide/).
 
 ## Huisstyle
-Om te conformeren aan de stijl van Peer2Peer wordt er gerefereerd naar diens style guide. Deze is te vinden [Huissstijlhandboek_Peer2Peer.pdf](https://github.com/Studievereniging-Peer2Peer/Peer2Peer-Software-Standards/files/10713521/Huissstijlhandboek_Peer2Peer.pdf)
+Om te conformeren aan de stijl van Peer2Peer wordt er gerefereerd naar diens style guide. Deze is hier te vinden: [Huisstijl Peer2Peer guide](https://github.com/Studievereniging-Peer2Peer/Peer2Peer-Software-Standards/files/10713521/Huissstijlhandboek_Peer2Peer.pdf)
